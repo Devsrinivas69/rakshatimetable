@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+.dark-mode {
+	background-color: #0f172a;
+	color: #e2e8f0;
+}
+
+.dark-mode .bg-white,
+.dark-mode .bg-slate-50,
+.dark-mode .bg-slate-100,
+.dark-mode .bg-slate-200 {
+	background-color: #111827 !important;
+}
+
+.dark-mode .text-slate-800,
+.dark-mode .text-slate-700,
+.dark-mode .text-slate-600,
+.dark-mode .text-slate-500,
+.dark-mode .text-slate-400 {
+	color: #e2e8f0 !important;
+}
+
+.dark-mode .border-slate-200,
+.dark-mode .border-slate-300 {
+	border-color: #1f2937 !important;
+}
